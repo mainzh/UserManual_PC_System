@@ -2,7 +2,7 @@
 
 用户手册 PC电脑系统
 
-# Windows系统下载
+# 1.Windows系统下载
 
 [下载 Windows 10](https://www.microsoft.com/zh-cn/software-download/windows10)
 
@@ -12,7 +12,7 @@
 
 * 直接安装，在装载 .iso 文件后，选择“sources/setup.exe”可跳过输入产品密钥
 
-## 微PE系统
+## 1.1.微PE系统
 
 [微PE工具箱 - 超好用的装机维护工具](https://www.wepe.com.cn/)
 
@@ -22,7 +22,7 @@
 
 ![image-20261028094004343](image/image-20261028094004343.png) 
 
-## 系统激活
+## 1.2.系统激活
 
 1、右键 开始菜单
 
@@ -34,7 +34,7 @@
 
 4、在“Activation Methods”中选择“1”激活Windows，选择“2”激活Office
 
-# 系统工具
+# 2.系统工具
 
 | 功能           | 链接                                                         |
 | -------------- | ------------------------------------------------------------ |
